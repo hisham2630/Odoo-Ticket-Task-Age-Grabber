@@ -30,8 +30,8 @@ A Node.js script that automatically retrieves ticket duration data from the Odoo
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd "odoo ticket task age grabber"
+git clone https://github.com/hisham2630/Odoo-Ticket-Task-Age-Grabber.git
+cd "Odoo-Ticket-Task-Age-Grabber"
 ```
 
 2. Install dependencies:
