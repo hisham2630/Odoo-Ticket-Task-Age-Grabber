@@ -72,12 +72,22 @@ const CONFIG = {
 
 Process all Excel files in the current directory:
 
+**Option 1: Using Batch File (Windows - Easiest)**
+```bash
+Double-click run.bat
+```
+The batch file will:
+- Run the Excel processing automatically
+- Keep the command window open when finished
+- Allow you to read all the logs
+- Wait for you to press any key before closing
+
+**Option 2: Using npm**
 ```bash
 npm start
 ```
 
-or
-
+**Option 3: Using Node directly**
 ```bash
 node index.js
 ```
